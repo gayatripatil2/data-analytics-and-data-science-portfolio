@@ -1,61 +1,98 @@
-# Hi, I'm Gayatri Patil! 👋
+### Hi, I'm Gayatri Patil! 👋
 
-### Aspiring Data Analyst | Python | SQL | Power BI | Machine Learning
+#### Aspiring Data Analyst | Aspiring Data Scientist
 
 Welcome to my GitHub portfolio!
 
-I am a Computer Science graduate with a strong interest in Data Analytics and Data Science. I enjoy working with data, discovering meaningful insights, and using analytical tools to solve real-world problems.
+I am a Computer Science graduate passionate about Data Analytics, Data Science and Machine Learning. I enjoy working with data, discovering meaningful insights, creating interactive dashboards and developing predictive models to solve real-world problems.
 
-I am continuously improving my technical skills and looking for opportunities to start my career as a Data Analyst.
+I am continuously improving my technical skills and building projects to strengthen my knowledge in the data domain.
 
 ---
 
-## 🎓 Education
+#### 💻 Technical Skills
 
-- **B.Tech in Computer Science**
-- Dr. Babasaheb Ambedkar Technological University, Lonere
-- **Data Science Training:** Datamites Institute, Pune
+**Programming:** Python, SQL
 
-## 🛠️ Technical Skills
+**Data Analysis:** Excel, Pandas, NumPy, Statistics
 
-- **Programming:** Python
-- **Database:** SQL
-- **Data Visualization:** Power BI
-- **Data Analysis:** Pandas, NumPy, Excel
-- **Statistics:** Descriptive Statistics, Hypothesis Testing
-- **Machine Learning:** Linear Regression, Ridge Regression, Model Evaluation
+**Data Visualization:** Power BI, Matplotlib, Seaborn
 
-## 📊 My Projects
+**Machine Learning:** Scikit-learn, Regression, Classification, Model Evaluation
 
-### 1. Mobile Sales Dashboard – Power BI
-- Developed an interactive dashboard to analyze mobile sales data.
-- Created KPIs and visualizations to understand sales performance.
-- Used charts and filters to present business insights.
+**Other Skills:** Data Cleaning, Exploratory Data Analysis (EDA), Feature Engineering
 
-### 2. Library Management System – SQL
-- Designed and worked with a relational database.
-- Practiced SQL queries for managing and retrieving library information.
-- Applied joins, aggregate functions, and other SQL concepts.
+---
 
-### 3. House Price Prediction – Machine Learning
+#### 📊 My Projects
+
+##### 1. Mobile Sales Dashboard
+**Tools:** Power BI, Power Query, DAX
+
+- Developed an interactive dashboard to analyze mobile sales performance.
+- Visualized sales by city, mobile model, brand and payment method.
+- Created KPI cards to monitor sales, quantity, transactions and average sales.
+- Implemented interactive slicers for detailed analysis.
+
+[View Project](Data-Analysis/Mobile-Sales-Dashboard/)
+
+##### 2. House Price Prediction
+**Tools:** Python, Pandas, NumPy, Scikit-learn, Matplotlib
+
 - Developed a machine learning model to predict house prices.
-- Performed data cleaning, exploratory data analysis, and feature engineering.
-- Applied Linear Regression and Ridge Regression.
-- Evaluated models using MAE, RMSE, and R² score.
-- Achieved an R² score of approximately 0.915 with a tuned Ridge Regression model using log-transformed target values.
+- Performed data cleaning and exploratory data analysis.
+- Applied feature engineering and regression techniques.
+- Evaluated model performance using R², MAE and RMSE.
 
-## 📜 Certifications
+[View Project](Machine-Learning/House-Price-Prediction/)
 
-- Data Science Training – Datamites Institute
-- SQL Certification
-- Excel Beginner to Advanced Certification
+##### 3. Bike Rental Prediction
+**Tools:** Python, Pandas, NumPy, Scikit-learn, Matplotlib
 
-## 🎯 Career Objective
+- Developed a machine learning model to predict daily bike rental demand.
+- Performed exploratory data analysis and feature engineering.
+- Compared multiple regression algorithms.
+- Used Gradient Boosting to develop the final prediction model.
 
-To begin my career as a Data Analyst where I can apply my technical knowledge, analytical thinking, and problem-solving skills to support data-driven business decisions while continuously learning and growing professionally.
+[View Project](Machine-Learning/Bike-Rental-Prediction/)
 
 ---
 
-⭐ Thank you for visiting my portfolio!
+#### 🎓 Education
 
-I am always eager to learn, explore new technologies, and work on interesting data projects.
+**Bachelor of Technology (B.Tech) – Computer Science**
+
+Dr. Babasaheb Ambedkar Technological University, Lonere
+
+Graduation Year: 2026
+
+CGPA: 8.50
+
+---
+
+#### 📜 Certifications & Training
+
+- Data Science Training – Datamites Institute, Pune
+- SQL Certification
+- Excel Beginner to Advanced
+- Power BI Certification
+
+---
+
+#### 🎯 Career Interests
+
+- Data Analyst
+- Data Scientist
+- Machine Learning
+
+---
+
+#### 📫 Connect With Me
+
+**LinkedIn:** [Gayatri Patil](https://www.linkedin.com/in/gayatri-patil-4892ba418/)
+
+**GitHub:** [gayatripatil2](https://github.com/gayatripatil2)
+
+---
+
+⭐ Thank you for visiting my portfolio! I'm always eager to learn, explore new technologies and work on interesting data-driven projects.
