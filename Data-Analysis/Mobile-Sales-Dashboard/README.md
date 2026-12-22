@@ -5,6 +5,10 @@ The Mobile Sales Dashboard is an interactive business intelligence project devel
 
 The dashboard helps users analyze sales data across different cities, mobile models, brands, months and payment methods.
 
+#### Dashboard Preview
+
+![Mobile Sales Dashboard](Dashboard_Screenshot.png)
+
 #### Tools & Technologies
 - Microsoft Power BI
 - Power Query
